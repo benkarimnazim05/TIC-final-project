@@ -7,7 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-    <title>Document</title>
+    <link rel="shortcut icon" href="img/image_c9232257.jpg" type="image/x-icon">
+    <title>TIC</title>
 </head>
 <body>
     <div class="top">
@@ -16,9 +17,9 @@
         </div>
         <div class="menu">
             <ul>
-                <li><a href="">HOME</a></li>
-                <li><a href="">CONTENT</a></li>
-                <li><a href="">ABOUT</a></li>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#c1">CONTENT</a></li>
+                <li><a href="#footer">ABOUT</a></li>
             </ul>
         </div>
     </div>
@@ -38,7 +39,7 @@
             <li>
                 <a href="#sum">Executive Summary</a>
                 <ul id="sub">
-                    <li>Scope, Objectives, and Modern Digital Ecosystem Overview</li>
+                    <li><a href="#sum">Scope, Objectives, and Modern Digital Ecosystem Overview</a></li>
                 </ul>
             </li><br>
             <li>
@@ -94,6 +95,9 @@
                 <ul id="sub">
                     <li><a href="#9.1">Technical Glossary</a></li>
                 </ul>
+            </li><br>
+            <li>
+                <a href="#ref">References</a>
             </li>
         </ol>
     </div>
@@ -139,27 +143,27 @@
             <table>
                 <thead>
                     <tr>
-                        <th>Attribute</th>
-                        <th>Information Technology (IT)</th>
-                        <th>Information & Communication Technologies (ICT)</th>
+                        <th id="col">Attribute</th>
+                        <th id="row">Information Technology (IT)</th>
+                        <th id="row">Information & Communication Technologies (ICT)</th>
                     </tr>
                 </thead>
 
                 <tbody>
                     <tr>
-                        <td><strong>Core Emphasis</strong></td>
+                        <td id="col"><strong>Core Emphasis</strong></td>
                         <td>Data processing, local storage, and system administration.</td>
                         <td>Convergence of computing with telecommunications and cloud collaboration.</td>
                     </tr>
 
                     <tr>
-                        <td><strong>Representative Tools</strong></td>
+                        <td id="col"><strong>Representative Tools</strong></td>
                         <td>On-premises servers, standalone desktop applications, local LANs.</td>
                         <td>Google Workspace, Microsoft 365, GitHub, VoIP, 5G networks, Cloud IaaS/SaaS.</td>
                     </tr>
 
                     <tr>
-                        <td><strong>Collaboration Model</strong></td>
+                        <td id="col"><strong>Collaboration Model</strong></td>
                         <td>Sequential file sharing via physical media or local network drives.</td>
                         <td>Real-time simultaneous co-authoring, branching, and cloud version history.</td>
                     </tr>
@@ -170,41 +174,30 @@
         <p>
             Every modern ICT tool—whether a cloud spreadsheet or a distributed code repository—relies on a five-layer architectural stack that abstracts hardware complexity into user-friendly interfaces.
         </p>
-        <div class="architecture">
-            <div class="layer">
-                <div class="layer-title">LAYER 5: COLLABORATIVE APPLICATIONS & DEVOPS TOOLS</div>
-                <div class="layer-content">
-                    [ Google Docs / Sheets ] &nbsp; [ Microsoft Word & Excel ] &nbsp; [ GitHub / Overleaf ]
+        <div class="diagram-container">
+            <div class="pyramid"></div>
+
+            <div class="layers">
+                <div class="layer-box small-text">
+                Collaborative applications &amp; DevOps Tools
+                </div>
+                <div class="layer-box">
+                Cloud Platforms &amp;<br>Middleware
+                </div>
+                <div class="layer-box">
+                Internet &amp; Transport<br>Protocols
+                </div>
+                <div class="layer-box">
+                Telecommunications &amp;<br>Network Infrastructure
+                </div>
+                <div class="layer-box">
+                Physical Computing Hardware
                 </div>
             </div>
-            <div class="layer">
-                <div class="layer-title">LAYER 4: CLOUD PLATFORMS & MIDDLEWARE (SaaS / PaaS / IaaS)</div>
-                <div class="layer-content">
-                    [ Google Cloud / Drive API ] &nbsp; [ Microsoft Azure / OneDrive ] &nbsp; [ Git Engine ]
-                </div>
-            </div>
-            <div class="layer">
-                <div class="layer-title">LAYER 3: INTERNET & TRANSPORT PROTOCOLS</div>
-                <div class="layer-content">
-                    [ HTTPS / TLS 1.3 ] &nbsp; [ TCP / IP ] &nbsp; [ SSH ] &nbsp; [ WebSockets / WebRTC ]
-                </div>
-            </div>
-            <div class="layer">
-                <div class="layer-title">LAYER 2: TELECOMMUNICATIONS & NETWORK INFRASTRUCTURE</div>
-                <div class="layer-content">
-                    [ Submarine Fiber Optics ] &nbsp; [ 5G / LTE Cellular ] &nbsp; [ Wi-Fi 6/7 Routers ]
-                </div>
-            </div>
-            <div class="layer">
-                <div class="layer-title">LAYER 1: PHYSICAL COMPUTING HARDWARE</div>
-                <div class="layer-content">
-                    [ Hyperscale Data Center Servers ] &nbsp; [ Workstations, Laptops, Smartphones ]
-                </div>
-            </div>
+        </div>
             <p class="figure-caption">
                 Figure 2.1: Five-Layer Architectural Stack of Modern ICT Ecosystems
             </p>
-        </div>
         <h3 id="2.1">
             <ul id="sub">
                 <li>Cloud Service Models (IaaS, PaaS, SaaS)</li>
@@ -360,39 +353,489 @@
         <table class="table-container">
             <thead>
                 <tr>
-                <th>Evaluation Criterion</th>
-                <th>Google Services (Google Workspace)</th>
-                <th>Microsoft Tools (Microsoft 365)</th>
+                <th id="col">Evaluation Criterion</th>
+                <th id="row">Google Services (Google Workspace)</th>
+                <th id="row">Microsoft Tools (Microsoft 365)</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                <td><strong>Architectural Philosophy</strong></td>
+                <td id="col"><strong>Architectural Philosophy</strong></td>
                 <td>100% browser-native, cloud-first design with zero local installation required.</td>
                 <td>Hybrid desktop-first power paired with cloud synchronization via OneDrive/SharePoint.</td>
                 </tr>
                 <tr>
-                <td><strong>Real-Time Co-Authoring</strong></td>
+                <td id="col"><strong>Real-Time Co-Authoring</strong></td>
                 <td>Seamless, low-latency simultaneous editing with instant cursor visibility.</td>
                 <td>Supported via OneDrive, though complex formatting occasionally locks sections.</td>
                 </tr>
                 <tr>
-                <td><strong>Advanced Data Analytics</strong></td>
+                <td id="col"><strong>Advanced Data Analytics</strong></td>
                 <td>Strong cloud queries (QUERY function, BigQuery connector) for moderate datasets.</td>
                 <td>Industry-leading depth in Excel (millions of rows, Power Query, VBA, complex Pivot Tables).</td>
                 </tr>
                 <tr>
-                <td><strong>Document Layout &amp; Publishing</strong></td>
+                <td id="col"><strong>Document Layout &amp; Publishing</strong></td>
                 <td>Clean, standardized web-friendly layouts ideal for rapid team drafting.</td>
                 <td>Granular typographic control, advanced pagination, academic citations, and print readiness.</td>
                 </tr>
                 <tr>
-                <td><strong>Offline Capability</strong></td>
+                <td id="col"><strong>Offline Capability</strong></td>
                 <td>Requires Chrome offline extension and pre-cached browser storage.</td>
                 <td>Full native functionality offline on Windows and macOS desktop clients.</td>
                 </tr>
             </tbody>
         </table>
+        <h2 id="c6">Chapter 6: Version Control & Collaborative Engineering – Git and GitHub</h2>
+        <p>
+            In software engineering, academic research, and technical documentation (such as LaTeX and 
+            HTML/CSS projects), traditional file-naming conventions (e.g., report_v1.docx, 
+            report_final2.docx) fail to scale. Git and GitHub solve this challenge through cryptographic 
+            version tracking and distributed collaboration. 
+        </p>
+        <h3 id="6.1">
+            <ul id="sub">
+                <li>Git: Distributed Version Control System (DVCS)</li>
+            </ul>
+        </h3>
+        <p>
+            Created by Linus Torvalds in 2005, Git is an open-source Distributed Version Control System 
+            that tracks changes across source code and text files over time. Unlike centralized systems, every 
+            contributor's local machine holds a complete clone of the repository, including its entire commit 
+            history, enabling offline commits, instant branching, and SHA-1/SHA-256 cryptographic 
+            integrity verification. 
+        </p>
+        <figure class="figure-container">
+            <img src="img/1000047637.jpg" alt="Git Distributed Three-Tree Architecture and Branch-Merge Workflow" class="centered-image">
+            <p class="figure-caption">
+                Figure 6.1: Git Distributed Three-Tree Architecture and Branch-Merge Workflow
+            </p>
+        </figure>
+        <h3 id="6.2">
+            <ul id="sub">
+                <li>Essential Git Commands & Operational Lifecycle</li>
+            </ul>
+        </h3>
+        <div class="git-commands-list">
+            <div class="git-command-item">
+                <div class="git-command-header">
+                <span class="git-command-badge">git init/ git clone &lt;url&gt;</span>
+                </div>
+                <ul class="git-command-desc">
+                <li>Initializes a new local repository or downloads a complete copy of a remote GitHub repository.</li>
+                </ul>
+            </div>
+
+            <div class="git-command-item">
+                <div class="git-command-header">
+                <span class="git-command-badge">git status &amp; git add</span>
+                </div>
+                <ul class="git-command-desc">
+                <li>Inspects modified files and stages snapshots into the index for the next commit.</li>
+                </ul>
+            </div>
+
+            <div class="git-command-item">
+                <div class="git-command-header">
+                <span class="git-command-badge">git commit -m "message"</span>
+                </div>
+                <ul class="git-command-desc">
+                <li>Records an immutable snapshot in local history with author metadata and timestamps.</li>
+                </ul>
+            </div>
+
+            <div class="git-command-item">
+                <div class="git-command-header">
+                <span class="git-command-badge">git branch &amp; git merge</span>
+                </div>
+                <ul class="git-command-desc">
+                <li>Creates isolated development lines for group members and integrates completed work back into main.</li>
+                </ul>
+            </div>
+
+            <div class="git-command-item">
+                <div class="git-command-header">
+                <span class="git-command-badge">git push &amp; git pull</span>
+                </div>
+                <ul class="git-command-desc">
+                <li>Synchronizes local commits to remote GitHub servers and fetches teammates' updates.</li>
+                </ul>
+            </div>
+        </div>
+        <h3 id="6.3">
+            <ul id="sub">
+                <li>GitHub: Cloud Hosting & Collaborative DevOps Platform</li>
+            </ul>
+        </h3>
+        <p>
+            GitHub builds upon Git by providing a cloud-hosted web platform for repository hosting, code 
+            review, and project management. Key features include: 
+        </p>
+        <ul>
+            <li>
+                <strong>Pull Requests (PRs) & Code Review:</strong>
+                Structured peer-review workflows allowing team members to inspect line-by-line diffs,
+                discuss changes, and approve merges safely.
+            </li>
+
+            <li>
+                <strong>README.md & Documentation:</strong>
+                Markdown-rendered repository front pages documenting project architecture,
+                installation steps, and group contributor rosters.
+            </li>
+
+            <li>
+                <strong>GitHub Issues & Projects:</strong>
+                Kanban boards and issue trackers for assigning tasks across team members.
+            </li>
+
+            <li>
+                <strong>GitHub Actions & GitHub Pages:</strong>
+                Automated Continuous Integration/Continuous Deployment (CI/CD) pipelines
+                and static web hosting for HTML/CSS portfolios and project reports.
+            </li>
+        </ul>
+        <h3 id="6.4">
+            <ul id="sub">
+                <li>Complementary Academic & Web Technologies (LaTeX, Overleaf & HTML/CSS)</li>
+            </ul>
+        </h3>
+        <p>
+            Alongside Word, Excel, and GitHub, modern technical reporting relies on markup and typesetting languages:
+        </p>
+        <ul>
+            <li>
+                <strong>LaTeX & Overleaf:</strong>
+                A high-precision document preparation system widely used in computer science and mathematics
+                for typesetting complex equations, automated bibliographies, and publication-grade PDFs
+                via cloud platforms like Overleaf.
+            </li>
+
+            <li>
+                <strong>HTML & CSS:</strong>
+                The foundational markup and styling standard of the World Wide Web, enabling structured
+                semantic reporting accessible across any desktop or mobile browser.
+            </li>
+        </ul>
+        <h2 id="c7">Chapter 7: Visual Data Representation, Charts & ICT Adoption Graphs</h2>
+        <p>
+            Quantitative evaluation of ICT ecosystems highlights how cloud productivity tools, collaborative 
+            repositories, and enterprise office suites dominate modern workflows. Below ae structured 
+            analytical graphs and statistical summaries illustrating global ICT tool adoption and collaborative 
+            efficiency gains. 
+        </p>
+        <h3 id="7.1">
+            <ul id="sub">
+                <li>Graph 1: Enterprise & Academic Adoption Rates by ICT Tool Category (2026)</li>
+            </ul>
+        </h3>
+        <div class="chart-card">
+            <h3 class="chart-title">Adoption Rate (%)</h3>
+
+            <div class="chart-body">
+                <div class="chart-labels">
+                <div>Typesetting &amp; Web (LaTeX/ HTML)</div>
+                <div>Video Conferencing (Meet/Teams)</div>
+                <div>Version Control (Git &amp; GitHub)</div>
+                <div>Cloud File Storage (Drive/OneDrive)</div>
+                <div>Office Productivity (MS 365/Google)</div>
+                <div>Cloud Email &amp; Messaging (Gmail/Teams)</div>
+                </div>
+
+                <div class="chart-bars-area">
+                <div class="chart-grid">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <div class="chart-rows">
+                    <div class="chart-row">
+                    <div class="bar" style="width: 67%;"></div>
+                    <span class="bar-value">67</span>
+                    </div>
+                    <div class="chart-row">
+                    <div class="bar" style="width: 82%;"></div>
+                    <span class="bar-value">82</span>
+                    </div>
+                    <div class="chart-row">
+                    <div class="bar" style="width: 84%;"></div>
+                    <span class="bar-value">84</span>
+                    </div>
+                    <div class="chart-row">
+                    <div class="bar" style="width: 88%;"></div>
+                    <span class="bar-value">88</span>
+                    </div>
+                    <div class="chart-row">
+                    <div class="bar" style="width: 91%;"></div>
+                    <span class="bar-value">91</span>
+                    </div>
+                    <div class="chart-row">
+                    <div class="bar" style="width: 94%;"></div>
+                    <span class="bar-value">94</span>
+                    </div>
+                </div>
+
+                <div class="chart-x-axis">
+                    <span>0</span><span>10</span><span>20</span><span>30</span><span>40</span>
+                    <span>50</span><span>60</span><span>70</span><span>80</span><span>90</span><span>100</span>
+                </div>
+                </div>
+            </div>
+
+            <div class="chart-legend">
+                <span class="legend-swatch"></span>
+                <span>Adoption Rate (%)</span>
+            </div>
+        </div>
+        <h3 id="7.2">
+            <ul id="sub">
+                <li>Graph 2: Project Turnaround Time Reduction via Cloud & Git Workflows</li>
+            </ul>
+        </h3>
+        <div class="effort-chart-card">
+            <h3 class="effort-chart-title">Comparative Team Effort Required per Deliverable (Hours)</h3>
+
+            <div class="effort-chart-body">
+                <div class="effort-y-axis">
+                <span>45</span>
+                <span>40</span>
+                <span>35</span>
+                <span>30</span>
+                <span>25</span>
+                <span>20</span>
+                <span>15</span>
+                <span>10</span>
+                <span>5</span>
+                <span>0</span>
+                </div>
+
+                <div class="effort-plot-area">
+                <div class="effort-grid">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <div class="effort-bars">
+                    <div class="effort-bar-col">
+                    <div class="effort-bar" style="height: 88.89%;">
+                        <span class="effort-value">40</span>
+                    </div>
+                    </div>
+
+                    <div class="effort-bar-col">
+                    <div class="effort-bar" style="height: 53.33%;">
+                        <span class="effort-value">24</span>
+                    </div>
+                    </div>
+
+                    <div class="effort-bar-col">
+                    <div class="effort-bar" style="height: 7.78%;">
+                        <span class="effort-value">3.5</span>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="effort-x-labels">
+                <div>Legacy Offline Workflow</div>
+                <div>Hybrid Local + Shared Cloud<br>Drive</div>
+                <div>Integrated Cloud Suite+<br>Git/GitHub</div>
+            </div>
+
+            <div class="effort-legend">
+                <span class="effort-swatch"></span>
+                <span>Hours Required</span>
+            </div>
+        </div>
+        <h3 id="7.3">
+            <ul id="sub">
+                <li>Quantitative Breakdown of Collaborative ICT Benefits</li>
+            </ul>
+        </h3>
+        <table class="table-container">
+            <thead>
+                <tr>
+                <th id="col">ICT Capability</th>
+                <th id="row">Primary Platform Example</th>
+                <th id="row">Measured Operational Impact</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td id="col">Real-Time Co-Editing</td>
+                <td>Google Docs / Overleaf</td>
+                <td>Eliminates duplicate file versions; enables simultaneous multi-author drafting.</td>
+                </tr>
+                <tr>
+                <td id="col">Pivot Table &amp; Data Modeling</td>
+                <td>Microsoft Excel / Google Sheets</td>
+                <td>Aggregates thousands of multi-dimensional records in seconds without manual formulas.</td>
+                </tr>
+                <tr>
+                <td id="col">Distributed Branching</td>
+                <td>Git &amp; GitHub Repositories</td>
+                <td>Provides full audit trail of contributor commits and zero-downtime rollbacks.</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2 id="c8">Chapter 8: Digital Transformation, Cybersecurity & Ethical Governance</h2>
+        <p>
+            As organizations migrate critical intellectual property onto Google Workspace, Microsoft 365, 
+            and GitHub repositories, robust security governance becomes mandatory. 
+        </p>
+        <ul>
+            <li>
+                <strong>Identity & Access Management (IAM):</strong>
+                Enforcing Multi-Factor Authentication (MFA), Sign-On (SSO), SSH keys, and
+                Personal Access Tokens (PATs) prevents unauthorized repository or cloud drive breaches.
+            </li>
+
+            <li>
+                <strong>Data Encryption & Privacy Compliance:</strong>
+                Cloud providers encrypt data at rest (AES-256) and in transit (TLS 1.3),
+                adhering to international privacy regulations such as GDPR.
+            </li>
+
+            <li>
+                <strong>Bridging the Digital Divide:</strong>
+                Ensuring equitable access to high-speed broadband, open source software
+                (Git, Linux, VS Code), and free educational tiers empowers students
+                worldwide to participate in the global digital economy.
+            </li>
+        </ul>
+        <h2 id="c9">Chapter 9: Conclusion & Technical Glossary </h2>
+        <p>
+            Information and Communication Technologies form the operational backbone of modern 
+            academic and professional life. By integrating cloud-native collaboration suites (Google 
+            Services), high-precision desktop and enterprise productivity tools (Microsoft 365 & Office), and 
+            distributed version control systems (Git & GitHub), organizations achieve unprecedented agility, 
+            transparency, and analytical rigor. Mastering these interconnected ecosystems equips computer 
+            sustainable digital innovation.  
+        </p>
+        <h3 id="9.1">
+            <ul id="sub">
+                <li>Technical Glossary</li>
+            </ul>
+        </h3>
+        <ul>
+            <li>
+                <strong>Cloud Computing (SaaS/PaaS/IaaS):</strong>
+                On demand delivery of computing resources and software applications over the internet.
+            </li>
+            <li>
+                <strong>Commit:</strong>
+                An atomic, timestamped snapshot of changes recorded in a Git repository.
+            </li>
+            <li>
+                <strong>Operational Transformation (OT):</strong>
+                A concurrency control algorithm enabling real-time collaborative editing in tools like Google Docs.
+            </li>
+            <li>
+                <strong>Pivot Table (Tableau Croisé Dynamique):</strong>
+                An interactive data summarization tool in Excel and Sheets used to group, sum, and average multi-dimensional datasets.
+            </li>
+            <li>
+                <strong>Repository (Repo):</strong>
+                A centralized storage location managed by Git/GitHub containing project files and their complete revision history.
+            </li>
+        </ul><br><br>
+        <h2 id="ref">References</h2>
+        <p>
+            The following academic textbooks, technical standards, and institutional reports support the 
+            architectural frameworks, software methodologies, and adoption metrics presented in this report 
+            (formatted in APA 7th Edition style):
+        </p>
+        <ol class="references">
+            <li>
+                <strong>Castells, M. (2010).</strong>
+                <em>The Rise of the Network Society</em> (2nd ed.). Wiley-Blackwell.
+            </li>
+            <li>
+                <strong>Chacon, S., & Straub, B. (2014).</strong>
+                <em>Pro Git</em> (2nd ed.). Apress.
+            </li>
+            <li>
+                <strong>Ellis, C. A., & Gibbs, S. J. (1989).</strong>
+                Concurrency control in groupware systems. <em>ACM SIGMOD Record, 18</em>(2), 399–407.
+            </li>
+            <li>
+                <strong>European Parliament & Council of the European Union. (2016).</strong>
+                Regulation (EU) 2016/679 (General Data Protection Regulation).
+                <em>Official Journal of the European Union, L 119</em>, 1–88.
+            </li>
+            <li>
+                <strong>Eurostat. (2025).</strong>
+                Cloud computing - statistics on the use by enterprises.
+                European Commission Statistical Office.
+            </li>
+            <li>
+                <strong>GitHub Docs. (2025).</strong>
+                <em>GitHub Documentation: Version Control, Pull Requests, and Collaborative Workflows.</em>
+                GitHub, Inc.
+            </li>
+            <li>
+                <strong>Google Workspace Documentation. (2025).</strong>
+                <em>Google Workspace Architecture, Security, and Collaboration Overview.</em>
+                Google LLC.
+            </li>
+            <li>
+                <strong>International Telecommunication Union (ITU). (2024).</strong>
+                <em>Measuring Digital Development: Facts and Figures 2024.</em>
+                ITU Publications.
+            </li>
+            <li>
+                <strong>Lamport, L. (1994).</strong>
+                <em>LaTeX: A Document Preparation System</em> (2nd ed.). Addison-Wesley.
+            </li>
+            <li>
+                <strong>Laudon, K. C., & Laudon, J. P. (2022).</strong>
+                <em>Management Information Systems: Managing the Digital Firm</em> (17th ed.). Pearson.
+            </li>
+            <li>
+                <strong>Mell, P., & Grance, T. (2011).</strong>
+                <em>The NIST Definition of Cloud Computing</em> (NIST Special Publication 800-145).
+                National Institute of Standards and Technology.
+            </li>
+            <li>
+                <strong>Microsoft Learn. (2025).</strong>
+                <em>Microsoft 365 Enterprise Documentation and Architecture.</em>
+                Microsoft Corporation.
+            </li>
+            <li>
+                <strong>Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020).</strong>
+                <em>Zero Trust Architecture</em> (NIST Special Publication 800-207).
+                National Institute of Standards and Technology.
+            </li>
+            <li>
+                <strong>Stack Overflow. (2025).</strong>
+                <em>2025 Developer Survey: Version Control, Cloud Platforms, and Integrated Development Environments.</em>
+                Stack Exchange Inc.
+            </li>
+            <li>
+                <strong>Tanenbaum, A. S., & Wetherall, D. J. (2021).</strong>
+                <em>Computer Networks</em> (6th ed.). Pearson.
+            </li>
+            <li>
+                <strong>UNESCO. (2023).</strong>
+                <em>Global Education Monitoring Report: Technology in Education — A Tool on Whose Terms?</em>
+                United Nations Educational, Scientific and Cultural Organization.
+            </li>
+            <li>
+                <strong>Walkenbach, J. (2019).</strong>
+                <em>Microsoft Excel 2019 Bible.</em> John Wiley & Sons.
+            </li>
+            <li>
+                <strong>World Wide Web Consortium (W3C). (2024).</strong>
+                <em>HTML Living Standard and CSS Snapshot.</em> W3C Publications.
+            </li>
+        </ol><br><br>
+        <footer id="footer">
+            <p class="made">Made by</p>
+            <p>BENELKADI Imane</p>
+            <p>BENKARIM Nazim</p>
+            <p>TAMOUN Oussama</p>
+        </footer>
     </div>
 </body>
 </html>
