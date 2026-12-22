@@ -1,0 +1,283 @@
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo img {
+    width: 20%;
+    height: auto;
+}
+
+.menu {
+    margin-right: 40px;
+    position: sticky;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 130%;
+    font-family: "Manrope", sans-serif;
+}
+.menu ul li a::after{
+    display: block;
+    content: "";
+    border: 1px solid;
+    border-image: linear-gradient(315deg, #03a9f4, #77d4ff)1;
+    transform: scaleX(0);
+    transition: transform 250ms ease-in-out;
+}
+.menu ul li a:hover::after{
+    transform: scaleX(1);
+}
+.menu ul li a.active {
+    color: black;
+}
+
+@media (max-width: 1000px) {
+    .top {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu ul {
+        gap: 25px;
+    }
+
+    .menu ul li a {
+        font-size: 18px;
+    }
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20%;
+}
+
+.intro img {
+    width: 220px;
+    height: auto;
+    object-fit: contain;
+}
+
+.str{
+    font-size: 27px;
+    font-family: "Manrope", sans-serif;
+    text-align: center;
+    color: #3b39b3;
+}
+
+.end{
+    font-size: 18px;
+    font-family: "Manrope", sans-serif;
+    text-align: center;
+    color: #000000;
+}
+
+h1{
+    font-family: "Manrope", sans-serif;
+    text-align: center;
+    color: #3b39b3;
+}
+.h1{
+    font-size: 22px;
+    font-family: "Manrope", sans-serif;
+    text-align: center;
+    color: #000000;
+}
+
+.content {
+    width: 80%;
+    margin-left: 3.5%;
+    text-align: left;
+}
+
+.content h2 {
+    font-size: 27px;
+    font-family: "Manrope", sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #03a9f4;
+    color: rgb(0, 0, 0);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.content ol li::marker {
+    font-size: 150%;
+    font-weight: bold;
+    color: #03a9f4;
+    font-family: "Manrope", sans-serif;
+}
+
+#sub ::marker {
+    font-size: 150%;
+    font-weight: bold;
+    color: #03a9f4;
+    font-family: "Manrope", sans-serif;
+}
+#sub li a{
+    color: rgb(0, 0, 0);
+    font-size: 100%;
+    font-family: "Manrope", sans-serif;
+}
+
+ol li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 150%;
+    font-family: "Manrope", sans-serif;
+}
+
+.report {
+    width: 90%;
+    margin-left: 3.5%;
+    text-align: left;
+}
+
+.report h2 {
+    font-size: 27px;
+    font-family: "Manrope", sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #03a9f4;
+    color: rgb(0, 0, 0);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.report p{
+    font-size: 18px;
+    font-family: "Manrope", sans-serif;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+h3{
+    color: rgb(0, 0, 0);
+    font-family: "Manrope", sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #03a9f4;
+}
+
+ul li {
+    color: rgb(0, 0, 0);
+    font-size: 110%;
+    font-family: "Manrope", sans-serif;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 30px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Manrope", sans-serif;
+    font-size: 14px;
+    color: #222;
+}
+
+th {
+    background-color: #1c395e;
+    color: white;
+    text-align: left;
+    padding: 12px 10px;
+    border: 1px solid #cbd0d6;
+    font-weight: bold;
+    vertical-align: top;
+}
+
+td {
+    padding: 12px 10px;
+    border: 1px solid #cbd0d6;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f5f6f8;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+td:first-child {
+    font-weight: normal;
+    width: 33%;
+}
+
+th:nth-child(2),
+th:nth-child(3),
+td:nth-child(2),
+td:nth-child(3) {
+    width: 33.5%;
+}
+
+.architecture {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+    color: #303744;
+}
+
+.layer {
+    margin-bottom: 12px;
+}
+
+.layer-title {
+    background-color: #edf0f2;
+    padding: 5px 10px;
+    border-left: 2px solid #777;
+    border-right: 2px solid #777;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.layer-content {
+    background-color: #f8f9fa;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-left: 2px solid #777;
+    border-right: 2px solid #777;
+}
+
+.layer::after {
+    content: "+----------------------------------------------------------+";
+    display: block;
+    color: #555;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-top: 1px dashed #555;
+    line-height: 1px;
+    height: 1px;
+}
+
+.figure-caption {
+    font-size: 13px;
+    margin-top: 15px;
+    color: #333;
+}
