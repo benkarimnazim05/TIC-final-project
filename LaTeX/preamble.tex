@@ -1,0 +1,98 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage{ragged2e}
+\usepackage{parskip}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+\usepackage[a4paper, top=2cm, bottom=2cm, left=2cm, right=2cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{indentfirst}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\usepackage[table]{xcolor}
+\definecolor{darkteal}{HTML}{003F47}
+\definecolor{peach}{HTML}{FFBD76}
+\definecolor{cream}{HTML}{FFF6E9}
+\definecolor{lightgray}{HTML}{F2F2F2}
+
+\usepackage{titlesec}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\titleformat{\chapter}[block]
+{\normalfont\bfseries\centering\color{darkteal}\huge}
+    {Chapter \thechapter:}
+    {0.5cm} {}
+\titlespacing*{\chapter}
+    {0pt}{20pt}{20pt}
+
+\titleformat{\section}[hang]
+    {\normalfont\bfseries\color{peach}\large\RaggedRight}
+    {\thesection}
+    {1em}{}
+\titlespacing*{\section}
+    {0pt}{15pt}{8pt}
+\titleformat{\subsection}
+    {\normalfont\bfseries\color{peach}\normalsize}
+    {\thesubsection}
+    {1em}{}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\renewcommand{\arraystretch}{1.4}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\graphicspath{{figures/}}
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    justification=centering
+}
+\usepackage{enumitem}
+\setlist[itemize]{
+    leftmargin=1.5cm,
+    itemsep=3pt
+}
+\setlist[enumerate]{
+    leftmargin=1.5cm,
+    itemsep=3pt
+}
+
+\renewcommand{\contentsname}{\hfill\huge\bfseries\color{darkteal} Contents \hfill}
+\usepackage{tocloft}
+\setlength{\cftbeforechapskip}{4pt}   
+\setlength{\cftbeforesecskip}{2pt} 
+\setlength{\cftchapnumwidth}{2.3em}
+\setlength{\cftsecnumwidth}{2.4em}
+\setlength{\cftsecindent}{2.4em}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkteal,
+    urlcolor=blue,
+    citecolor=darkteal
+}
